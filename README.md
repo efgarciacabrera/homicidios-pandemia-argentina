@@ -22,4 +22,4 @@ Los datos no se incluyen en este repositorio. Provienen del **Sistema de Alerta 
 
 ## Sobre este proyecto
 
-Es la segunda iteración de esta pregunta de investigación. La primera versión, hecha en Power BI/Excel durante el curso de Data Analysis, está en [homicidios-dashboard-powerbi](https://github.com/efgarcicabrera/homicidios-dashboard-powerbi) — ahí el tratamiento causal es más laxo; en esta versión se incorporó un marco explícito de correlación vs. causalidad.
+Es la segunda iteración de esta pregunta de investigación. La primera versión, hecha en Power BI/Excel durante el curso de Data Analysis, está en [homicidios-dashboard-powerbi](https://github.com/efgarciacabrera/homicidios-dashboard-powerbi) — ahí el tratamiento causal es más laxo; en esta versión se incorporó un marco explícito de correlación vs. causalidad.
